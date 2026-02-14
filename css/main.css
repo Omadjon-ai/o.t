@@ -1,0 +1,232 @@
+/* open-sans-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Open Sans";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/open-sans-v44-latin-regular.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* open-sans-500 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Open Sans";
+  font-style: normal;
+  font-weight: 500;
+  src: url("../fonts/open-sans-v44-latin-500.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* open-sans-600 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Open Sans";
+  font-style: normal;
+  font-weight: 600;
+  src: url("../fonts/open-sans-v44-latin-600.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* open-sans-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Open Sans";
+  font-style: normal;
+  font-weight: 700;
+  src: url("../fonts/open-sans-v44-latin-700.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* open-sans-800 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Open Sans";
+  font-style: normal;
+  font-weight: 800;
+  src: url("../fonts/open-sans-v44-latin-800.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+a {
+  text-decoration: none;
+}
+body {
+  width: 100%;
+  height: 100%;
+  font-family: "Open Sans";
+}
+.parent {
+  width: 100%;
+  max-width: 1218px;
+  height: 743px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.parent-one-child {
+  max-width: 50%;
+  background-color: #3949ab;
+  background-image: url(../images/Back.png);
+  background-repeat: no-repeat;
+  background-position: 145px 210px;
+  padding: 68px;
+  border-radius: 24px 0 0 24px;
+}
+.img-one {
+  width: 200px;
+  height: 49px;
+  opacity: 1;
+}
+.two-img {
+  width: 367px;
+  height: 367px;
+  opacity: 1;
+  border-radius: 182px;
+}
+.parent-title {
+  h2 {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 200%;
+    text-align: center;
+    color: white;
+  }
+  p {
+    font-size: 14px;
+    line-height: 200%;
+    text-align: center;
+    color: grey;
+  }
+}
+.parent-two-child {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 1;
+  border-top-right-radius: 24px;
+  border-bottom-right-radius: 24px;
+  padding-top: 32px;
+  padding-right: 64px;
+  padding-bottom: 32px;
+  padding-left: 64px;
+  border: 1px solid rgb(189, 188, 188);
+}
+.welcome {
+  font-weight: 600;
+  font-size: 24px;
+  padding-bottom: 64px;
+  padding-top: 94px;
+}
+.step-form {
+  display: flex;
+  flex-direction: column;
+  input {
+    margin-bottom: 16px;
+  }
+  a {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    color: #6f74dd;
+    text-align: right;
+    margin-bottom: 32px;
+  }
+}
+#email {
+  width: 358px;
+  height: 40px;
+  opacity: 1;
+}
+#parol {
+  width: 358px;
+  height: 40px;
+  opacity: 1;
+}
+.btn {
+  width: 358px;
+  height: 40px;
+  opacity: 1;
+  border-radius: 40px;
+  gap: 8px;
+  padding-right: 96px;
+  padding-left: 96px;
+  background-color: #3949ab;
+  color: white;
+}
+.line {
+  width: 215px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.google {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #3949ab;
+  width: 175px;
+  height: 40px;
+  opacity: 1;
+  border-radius: 40px;
+  border-width: 1px;
+  gap: 8px;
+  padding-right: 24px;
+  padding-left: 24px;
+}
+.googl {
+  display: flex;
+  gap: 8px;
+  padding-bottom: 24px;
+}
+.bottom-text {
+  font-size: 14px;
+  color: grey;
+  padding-bottom: 16px;
+}
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 358px;
+  height: 40px;
+  opacity: 1;
+  border-radius: 40px;
+  gap: 8px;
+  padding-right: 24px;
+  padding-left: 24px;
+  border: 1px solid #3949ab;
+  opacity: 1;
+}
+@media only screen and (max-width: 750px) {
+  .parent {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .parent-one-child,
+  .parent-two-child {
+    max-width: 100%;
+    width: 100%;
+    border-radius: 24px 24px 0 0;
+    padding: 32px;
+  }
+
+  .parent-two-child {
+    border-radius: 0 0 24px 24px;
+    padding: 32px;
+  }
+
+  .btn,
+  #email,
+  #parol {
+    width: 100%;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .googl {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
